@@ -35,10 +35,6 @@ marketing-measurement-framework/
 ├── README.md
 └── requirements.txt
 
- Tools & Libraries
-PurposeToolLanguagePython 3.10Data manipulationpandas, numpyMMM / RegressionstatsmodelsMTA (Markov chain)pychattrIncrementality testingscipy.statsVisualisationmatplotlib, seaborn, plotlyDashboardPower BI Desktop
-Install all dependencies:
-bashpip install pandas numpy statsmodels pychattr scipy matplotlib seaborn plotly
 
  **Dataset**
 1. Weekly Spend & Revenue (weekly_spend_revenue.csv)
