@@ -1,10 +1,10 @@
-Marketing Measurement Triangulation Framework
-A Portfolio Study in Marketing Analytics
+**Marketing Measurement Triangulation Framework
+A Portfolio Study in Marketing Analytics**
 
-Disclaimer: This is a portfolio project built for learning purposes using publicly available and simulated e-commerce data. It demonstrates applied understanding of MMM, MTA, and incrementality testing methodologies.
+This is a portfolio project built for learning purposes using publicly available and simulated e-commerce data. It demonstrates applied understanding of MMM, MTA, and incrementality testing methodologies.
 
 
-📌 Project Summary
+**Project Summary**
 One of the most persistent challenges in marketing analytics is attribution — understanding which channels actually drive conversions, and by how much. No single measurement method answers this reliably on its own:
 
 MMM sees the macro picture but can't track individual behaviour
@@ -13,7 +13,7 @@ Incrementality testing is the most causally rigorous but expensive to run at sca
 
 This project builds all three methods on the same dataset and triangulates findings — identifying where models agree (high confidence) and where they diverge (signals worth investigating).
 
-📁 Project Structure
+**Project Structure**
 marketing-measurement-framework/
 │
 ├── data/
@@ -35,12 +35,12 @@ marketing-measurement-framework/
 ├── README.md
 └── requirements.txt
 
-🔧 Tools & Libraries
+ Tools & Libraries
 PurposeToolLanguagePython 3.10Data manipulationpandas, numpyMMM / RegressionstatsmodelsMTA (Markov chain)pychattrIncrementality testingscipy.statsVisualisationmatplotlib, seaborn, plotlyDashboardPower BI Desktop
 Install all dependencies:
 bashpip install pandas numpy statsmodels pychattr scipy matplotlib seaborn plotly
 
-📊 Dataset
+ **Dataset**
 1. Weekly Spend & Revenue (weekly_spend_revenue.csv)
 Simulated 104 weeks (2 years) of marketing spend across 5 channels and resulting revenue.
 ColumnDescriptionweekWeek start daterevenueTotal weekly revenue (£)spend_paid_searchGoogle/Bing paid search spendspend_paid_socialFacebook/Instagram spendspend_displayProgrammatic display spendspend_emailEmail campaign costspend_affiliateAffiliate channel spendseasonality_indexIndex for holiday/seasonal effect (1.0 = baseline)
